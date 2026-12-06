@@ -1,0 +1,32 @@
+
+name: Generate GitHub Profile Statistics
+
+on:
+  workflow_dispatch:
+
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-stats:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Profile Summary Cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+        with:
+          USERNAME: Shivakantpandey7370
+          BRANCH_NAME: main
+          TIME_ZONE: Asia/Kolkata
+          AUTO_PUSH: true
+          THEME: github_dark
