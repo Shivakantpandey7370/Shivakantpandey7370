@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:shiva7nav@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shiva7nav%40gmail.com&su=Regarding%20a%20Career%20Opportunity">
     <img src="https://img.shields.io/badge/Email_Me-16836D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Shivakantpandey7370?tab=repositories">
@@ -225,7 +225,7 @@ I'm interested in opportunities in:
 </p>
 
 <p align="center">
-  <a href="mailto:shiva7nav@gmail.com">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shiva7nav%40gmail.com&su=Regarding%20a%20Career%20Opportunity">
     <img src="https://img.shields.io/badge/Email_Me-16836D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/Shivakantpandey7370">
