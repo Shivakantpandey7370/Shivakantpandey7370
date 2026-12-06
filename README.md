@@ -130,18 +130,23 @@ I'm **Shiva Kant Pandey**, a Python Backend Developer focused on building reliab
 
 ## 🚀 Featured Projects
 
-### 🏢 Smart HRM Automation Dashboard
 
-An automated employee management and data extraction dashboard built using **Python, Selenium and FastAPI**.
+<!-- ==================== FEATURED PROJECTS ==================== -->
+
+## 🚀 Featured Projects
+
+### 🏢 01. Smart HRM Automation Dashboard
+
+An automated employee management and data extraction dashboard designed to simplify HR operations.
 
 **Key Features**
 
 - Automated OrangeHRM login and navigation.
 - Employee creation and verification.
 - Paginated employee data extraction.
-- CSV report generation.
+- Automated CSV report generation.
 - Interactive FastAPI dashboard.
-- Error handling, logging and screenshots.
+- Exception handling, logging and screenshots.
 
 **Technology Stack**
 
@@ -150,10 +155,64 @@ An automated employee management and data extraction dashboard built using **Pyt
 </p>
 
 <a href="https://github.com/Shivakantpandey7370/smart-hrm-automation-dashboard">
-  <img src="https://img.shields.io/badge/View_Source_Code-16836D?style=for-the-badge&logo=github&logoColor=white" alt="View Project" />
+  <img src="https://img.shields.io/badge/View_Source_Code-16836D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
 </a>
 
 ---
+
+### 📊 02. Production Monitoring & Analytics System
+
+A backend application designed to manage production data, monitor operational performance and generate analytical reports.
+
+**Key Features**
+
+- Developed 15+ REST API endpoints.
+- Implemented 8+ reporting APIs.
+- Production data management.
+- Database-driven analytics.
+- Structured API responses.
+- Production monitoring and reporting.
+
+**Technical Concepts**
+
+![REST APIs](https://img.shields.io/badge/REST_APIs-16836D?style=for-the-badge)
+![Analytics](https://img.shields.io/badge/Analytics-103F36?style=for-the-badge)
+![Database](https://img.shields.io/badge/Database-16836D?style=for-the-badge)
+![Reporting](https://img.shields.io/badge/Reporting-103F36?style=for-the-badge)
+
+---
+
+### 🔐 03. User Authentication & Notes Management API
+
+A secure backend application implementing user authentication and personalized notes management through protected REST APIs.
+
+**Key Features**
+
+- User registration and login.
+- JWT-based authentication.
+- Protected API endpoints.
+- Create, Read, Update and Delete notes.
+- Pydantic-based request validation.
+- Centralized exception handling.
+
+**Technical Concepts**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-103F36?style=for-the-badge)
+![CRUD](https://img.shields.io/badge/CRUD-16836D?style=for-the-badge)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+
+---
+
+<p align="center">
+  <a href="https://github.com/Shivakantpandey7370?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Projects-16836D?style=for-the-badge&logo=github&logoColor=white" alt="Explore Projects" />
+  </a>
+</p>
+
+---
+
 
 ### 🌐 Personal Developer Portfolio
 
@@ -220,17 +279,26 @@ I'm interested in opportunities in:
 
 ## 🤝 Let's Connect
 
+
+
 <p align="center">
-  <b>Interested in collaborating or discussing career opportunities?</b>
+  <b>Open to Internship, Full-Time Opportunities & Professional Collaboration</b>
 </p>
 
 <p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shiva7nav%40gmail.com&su=Regarding%20a%20Career%20Opportunity">
-    <img src="https://img.shields.io/badge/Email_Me-16836D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shiva7nav%40gmail.com&amp;su=Regarding%20a%20Career%20Opportunity">
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
+
   <a href="https://github.com/Shivakantpandey7370">
     <img src="https://img.shields.io/badge/GitHub-103F36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+
+</p>
+
+<p align="center">
+  📧 <b>shiva7nav@gmail.com</b>
 </p>
 
 <p align="center">
@@ -238,6 +306,7 @@ I'm interested in opportunities in:
 </p>
 
 ---
+
 
 <!-- ==================== FOOTER ==================== -->
 
