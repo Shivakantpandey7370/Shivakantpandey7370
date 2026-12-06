@@ -24,14 +24,21 @@
 </p>
 
 <p align="center">
-  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=shiva7nav%40gmail.com&su=Regarding%20a%20Career%20Opportunity">
-    <img src="https://img.shields.io/badge/Email_Me-16836D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="https://www.linkedin.com/in/shiva-kant-pandey">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://shivakantpandey7370.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-16836D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shiva7nav%40gmail.com">
+    <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
   <a href="https://github.com/Shivakantpandey7370?tab=repositories">
     <img src="https://img.shields.io/badge/Explore_Projects-103F36?style=for-the-badge&logo=github&logoColor=white" alt="Projects" />
   </a>
   <img src="https://img.shields.io/badge/Open_to_Work-16836D?style=for-the-badge" alt="Open to Work" />
 </p>
+
 
 ---
 
@@ -275,26 +282,29 @@ I'm interested in opportunities in:
 
 ---
 
-<!-- ==================== CONTACT ==================== -->
+
+
+<!-- ==================== CONTACT SECTION ==================== -->
 
 ## 🤝 Let's Connect
-
-
 
 <p align="center">
   <b>Open to Internship, Full-Time Opportunities & Professional Collaboration</b>
 </p>
 
 <p align="center">
-
-  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shiva7nav%40gmail.com&amp;su=Regarding%20a%20Career%20Opportunity">
+  <a href="https://www.linkedin.com/in/shiva-kant-pandey">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://shivakantpandey7370.github.io/">
+    <img src="https://img.shields.io/badge/Portfolio-16836D?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=shiva7nav%40gmail.com">
     <img src="https://img.shields.io/badge/Email_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Me" />
   </a>
-
   <a href="https://github.com/Shivakantpandey7370">
-    <img src="https://img.shields.io/badge/GitHub-103F36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-21262D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-
 </p>
 
 <p align="center">
@@ -304,6 +314,8 @@ I'm interested in opportunities in:
 <p align="center">
   <b>Let's build something impactful together.</b>
 </p>
+
+---
 
 ---
 
