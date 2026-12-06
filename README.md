@@ -133,6 +133,9 @@ I'm **Shiva Kant Pandey**, a Python Backend Developer focused on building reliab
 
 ---
 
+
+
+
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 ## 🚀 Featured Projects
@@ -144,71 +147,181 @@ I'm **Shiva Kant Pandey**, a Python Backend Developer focused on building reliab
 
 ### 🏢 01. Smart HRM Automation Dashboard
 
-An automated employee management and data extraction dashboard designed to simplify HR operations.
+A web-based employee management and data extraction automation dashboard built using Python, Selenium and FastAPI.
 
-**Key Features**
+#### ✨ Key Features
 
 - Automated OrangeHRM login and navigation.
 - Employee creation and verification.
 - Paginated employee data extraction.
 - Automated CSV report generation.
-- Interactive FastAPI dashboard.
-- Exception handling, logging and screenshots.
+- Interactive web-based automation dashboard.
+- Exception handling and structured logging.
+- Automatic failure screenshots.
+- Modular project architecture.
 
-**Technology Stack**
+#### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,selenium,html,css,js&theme=dark" alt="HRM Technology Stack" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,js&theme=dark" alt="Programming Languages" />
 </p>
 
+#### ⚙️ Frameworks & Libraries
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)
+![Jinja2](https://img.shields.io/badge/Jinja2-B41717?style=for-the-badge&logo=jinja&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-103F36?style=for-the-badge)
+![Python Multipart](https://img.shields.io/badge/Python_Multipart-16836D?style=for-the-badge)
+
+#### 🧰 Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,powershell&theme=dark" alt="Development Tools" />
+</p>
+
+![Chrome](https://img.shields.io/badge/Google_Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)
+![ChromeDriver](https://img.shields.io/badge/ChromeDriver-16836D?style=for-the-badge)
+![pip](https://img.shields.io/badge/pip-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Virtual Environment](https://img.shields.io/badge/Virtual_Environment-103F36?style=for-the-badge)
+
+#### 🧠 Technical Concepts
+
+![Web Automation](https://img.shields.io/badge/Web_Automation-16836D?style=flat-square)
+![Web Scraping](https://img.shields.io/badge/Data_Extraction-103F36?style=flat-square)
+![CSV](https://img.shields.io/badge/CSV_Processing-16836D?style=flat-square)
+![Logging](https://img.shields.io/badge/Logging-103F36?style=flat-square)
+![Exception Handling](https://img.shields.io/badge/Exception_Handling-16836D?style=flat-square)
+![REST API](https://img.shields.io/badge/REST_API-103F36?style=flat-square)
+![Modular Architecture](https://img.shields.io/badge/Modular_Architecture-16836D?style=flat-square)
+![Pagination](https://img.shields.io/badge/Pagination-103F36?style=flat-square)
+
 <a href="https://github.com/Shivakantpandey7370/smart-hrm-automation-dashboard">
-  <img src="https://img.shields.io/badge/View_Source_Code-16836D?style=for-the-badge&logo=github&logoColor=white" alt="Source Code" />
+  <img src="https://img.shields.io/badge/View_Source_Code-16836D?style=for-the-badge&logo=github&logoColor=white" alt="View Project" />
 </a>
 
 ---
 
 ### 📊 02. Production Monitoring & Analytics System
 
-A backend application designed to manage production data, monitor operational performance and generate analytical reports.
+A database-driven backend application designed to manage production records, monitor operational performance and generate analytical reports.
 
-**Key Features**
+#### ✨ Key Features
 
 - Developed 15+ REST API endpoints.
 - Implemented 8+ reporting APIs.
-- Production data management.
-- Database-driven analytics.
-- Structured API responses.
-- Production monitoring and reporting.
+- Production line and product management.
+- Shift and daily production record management.
+- Production trend analysis.
+- Energy consumption reporting.
+- Request validation and duplicate checks.
+- Relational database design.
 
-**Technical Concepts**
+#### 💻 Programming Languages
 
-![REST APIs](https://img.shields.io/badge/REST_APIs-16836D?style=for-the-badge)
-![Analytics](https://img.shields.io/badge/Analytics-103F36?style=for-the-badge)
-![Database](https://img.shields.io/badge/Database-16836D?style=for-the-badge)
-![Reporting](https://img.shields.io/badge/Reporting-103F36?style=for-the-badge)
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+</p>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### ⚙️ Frameworks & Libraries
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+
+#### 🗄️ Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+</p>
+
+![Relational Database](https://img.shields.io/badge/Relational_Database-16836D?style=for-the-badge)
+![ORM](https://img.shields.io/badge/Object_Relational_Mapping-103F36?style=for-the-badge)
+
+#### 🧰 API & Development Technologies
+
+![REST API](https://img.shields.io/badge/REST_API-16836D?style=for-the-badge)
+![API Validation](https://img.shields.io/badge/API_Validation-103F36?style=for-the-badge)
+![Reporting APIs](https://img.shields.io/badge/Reporting_APIs-16836D?style=for-the-badge)
+
+#### 🧠 Technical Concepts
+
+![CRUD](https://img.shields.io/badge/CRUD_Operations-16836D?style=flat-square)
+![SQL Joins](https://img.shields.io/badge/SQL_Joins-103F36?style=flat-square)
+![Database Design](https://img.shields.io/badge/Database_Design-16836D?style=flat-square)
+![Data Modeling](https://img.shields.io/badge/Data_Modeling-103F36?style=flat-square)
+![Analytics](https://img.shields.io/badge/Data_Analytics-16836D?style=flat-square)
+![Data Validation](https://img.shields.io/badge/Data_Validation-103F36?style=flat-square)
+![Reporting](https://img.shields.io/badge/Reporting-16836D?style=flat-square)
+![Exception Handling](https://img.shields.io/badge/Exception_Handling-103F36?style=flat-square)
 
 ---
 
 ### 🔐 03. User Authentication & Notes Management API
 
-A secure backend application implementing user authentication and personalized notes management through protected REST APIs.
+A secure backend application providing user authentication and personalized notes management through protected REST APIs.
 
-**Key Features**
+#### ✨ Key Features
 
 - User registration and login.
 - JWT-based authentication.
+- Token generation and validation.
 - Protected API endpoints.
-- Create, Read, Update and Delete notes.
+- User-specific notes management.
+- Complete CRUD operations.
 - Pydantic-based request validation.
 - Centralized exception handling.
+- Service-layer architecture.
+- Interactive API documentation.
 
-**Technical Concepts**
+#### 💻 Programming Languages
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+</p>
+
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### ⚙️ Frameworks & Libraries
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-103F36?style=for-the-badge)
-![CRUD](https://img.shields.io/badge/CRUD-16836D?style=for-the-badge)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge)
+![Uvicorn](https://img.shields.io/badge/Uvicorn-103F36?style=for-the-badge)
+
+#### 🗄️ Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
+</p>
+
+![ORM](https://img.shields.io/badge/SQLAlchemy_ORM-16836D?style=for-the-badge)
+
+#### 🔐 Authentication & Security
+
+![JWT](https://img.shields.io/badge/JSON_Web_Token-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![Authentication](https://img.shields.io/badge/Authentication-16836D?style=for-the-badge)
+![Authorization](https://img.shields.io/badge/Authorization-103F36?style=for-the-badge)
+![API Security](https://img.shields.io/badge/API_Security-16836D?style=for-the-badge)
+
+#### 🧰 API & Development Tools
+
+![Swagger](https://img.shields.io/badge/Swagger_UI-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-16836D?style=for-the-badge)
+
+#### 🧠 Technical Concepts
+
+![CRUD](https://img.shields.io/badge/CRUD_Operations-16836D?style=flat-square)
+![Token Validation](https://img.shields.io/badge/Token_Validation-103F36?style=flat-square)
+![Protected Routes](https://img.shields.io/badge/Protected_Routes-16836D?style=flat-square)
+![Service Layer](https://img.shields.io/badge/Service_Layer-103F36?style=flat-square)
+![Data Validation](https://img.shields.io/badge/Data_Validation-16836D?style=flat-square)
+![Exception Handling](https://img.shields.io/badge/Exception_Handling-103F36?style=flat-square)
+![API Documentation](https://img.shields.io/badge/API_Documentation-16836D?style=flat-square)
 
 ---
 
