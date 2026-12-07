@@ -12,7 +12,7 @@
 <h1 align="center">Hi, I'm Shiva Kant Pandey 👋</h1>
 
 <h3 align="center">
-  Software Engineer | Python Backend Developer | AI & Automation
+  Software Engineer | Python Backend Developer | AI Engineer | AI Automation Engineer
 </h3>
 
 <p align="center">
@@ -384,10 +384,17 @@ I'm interested in opportunities in:
 - Software Engineering
 - Python Development
 - Backend Development
+- python Backend Engineer
 - AI Application Development
 - Automation Engineering
+- AI Engineer
+- Associate python Engineer
+
+
 
 <p align="center">
+    <img src="https://img.shields.io/badge/Internship-Available-16836D?style=for-the-badge" alt="Imediate Joinner" />
+
   <img src="https://img.shields.io/badge/Internship-Available-16836D?style=for-the-badge" alt="Internship" />
   <img src="https://img.shields.io/badge/Full_Time-Available-103F36?style=for-the-badge" alt="Full Time" />
   <img src="https://img.shields.io/badge/Relocation-Open-16836D?style=for-the-badge" alt="Relocation" />
