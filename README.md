@@ -57,6 +57,10 @@ I'm **Shiva Kant Pandey**, a Python Backend Developer focused on building reliab
 - 🌱 Learning advanced backend architecture and system design.
 - 💼 Open to internship and full-time opportunities.
 - 🌍 Based in India | Open to Relocate.
+  <p align="center">
+  <img src="https://img.shields.io/badge/✓_OPEN_TO_WORK-16836D?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/✓_IMMEDIATE_JOINER-238636?style=for-the-badge" />
+</p>
 
 ---
 
